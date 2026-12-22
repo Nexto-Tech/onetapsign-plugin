@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "onetapsign": {
+      "type": "http",
+      "url": "https://api.onetapsign.com/mcp"
+    }
+  }
+}

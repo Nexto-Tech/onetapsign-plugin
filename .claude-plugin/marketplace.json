@@ -1,0 +1,17 @@
+{
+  "name": "onetapsign",
+  "description": "Official OneTapSign plugins: e-signature from your AI assistant.",
+  "owner": {
+    "name": "OneTapSign",
+    "email": "hello@onetapsign.com"
+  },
+  "plugins": [
+    {
+      "name": "onetapsign",
+      "source": "./plugins/onetapsign",
+      "description": "Send documents for e-signature, chase signers, track status, fetch signed copies, and run form-to-contract flows with OneTapSign.",
+      "category": "productivity",
+      "homepage": "https://onetapsign.com"
+    }
+  ]
+}

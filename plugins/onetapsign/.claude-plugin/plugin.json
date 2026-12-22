@@ -1,0 +1,25 @@
+{
+  "name": "onetapsign",
+  "displayName": "OneTapSign",
+  "version": "1.0.0",
+  "description": "Send documents for e-signature, chase signers, track status, fetch signed copies, and run form-to-contract flows with OneTapSign.",
+  "author": {
+    "name": "OneTapSign",
+    "email": "hello@onetapsign.com",
+    "url": "https://onetapsign.com"
+  },
+  "homepage": "https://onetapsign.com",
+  "keywords": [
+    "e-signature",
+    "esign",
+    "contracts",
+    "documents",
+    "forms",
+    "signing"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://onetapsign.com/agents",
+  "supportUrl": "mailto:hello@onetapsign.com",
+  "privacyPolicyUrl": "https://onetapsign.com/privacy",
+  "license": "MIT"
+}
