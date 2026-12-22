@@ -23,8 +23,10 @@ grant an organization.
   Phone numbers go in E.164 form (`+4791234567`). If the user gives a local
   number, ask for the country unless it is obvious from the conversation.
 
-Never guess or make up a name, email address or phone number. If one is
-missing, ask.
+Never guess or make up a name, email address or phone number. If the user names
+someone without contact details, look them up with `list_recipients`: it lists
+people this organization has sent to before. Show the match in the
+confirmation. If there is none, or more than one, ask.
 
 Leave these out unless the user asks for them:
 
@@ -84,7 +86,8 @@ signing links unless the user asks; signers get their own link.
 
 Find the request (see the signature-status skill), confirm the new person's
 name and address with the user, then call `add_signatory`. It costs one credit
-and they are invited at once. Only a request that is still pending can take another signer.
+and they are invited at once. Only a request that is still pending can take
+another signer.
 
 ## When it fails
 

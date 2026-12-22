@@ -36,7 +36,9 @@ not ask the user for them and do not put them in `prefill`.
 ## 3. Get the recipient
 
 Email, mobile number (E.164, `+4791234567`) or both. A name is optional: the
-recipient confirms their own name on the form. Never guess contact details.
+recipient confirms their own name on the form. Never guess contact details. If
+the user only gives a name, `list_recipients` finds people the organization has
+sent signature requests to before; ask when there is no single match.
 
 ## 4. Confirm, then send
 

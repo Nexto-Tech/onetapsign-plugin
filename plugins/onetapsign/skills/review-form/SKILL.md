@@ -1,6 +1,6 @@
 ---
 name: review-form
-description: Review OneTapSign forms that recipients have filled in and submitted: check the answers, then approve the form so the contract goes out for signing, or send it back with a note. Use when the user asks what forms are waiting for review, whether someone has filled in their form, to check or approve a submitted form, or to ask a recipient to correct something.
+description: Review OneTapSign forms that recipients have filled in and submitted: check the answers, then approve the form so the contract goes out for signing, or send it back with a note. Use when the user asks what forms are waiting for review, whether someone has filled in their form, to check or approve a submitted form, to ask a recipient to correct something, to change the contract text for one person, or to delete the answers in a finished form.
 ---
 
 # Review a submitted form
@@ -60,8 +60,20 @@ recipient exactly what to fix, in the recipient's language, written so it
 makes sense on its own. Show the user the note before sending it; the
 recipient is notified at once.
 
+**Change the contract text for this form only.** When the answers are right but
+the wording needs an exception, read the text with `get_form_contract`, show
+the user the exact change, and after a yes call `update_form_contract` with a
+`bodyPatch`. Then approve as above. The template is not changed.
+
 **Withdraw.** `cancel_form` closes the form for good and the credit is not
 returned. Confirm first.
+
+## Delete someone's answers
+
+For a privacy request on a form that is completed or cancelled,
+`erase_form_answers` deletes the answers and the recipient's contact details for
+good. A signed contract is kept; it is a separate document. Name the person and
+the form, say that it cannot be undone, and wait for a yes.
 
 ## 4. Report
 

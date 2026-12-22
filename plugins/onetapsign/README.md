@@ -11,7 +11,9 @@ and teaches it the jobs people actually ask for.
 | "Send this NDA to kari@example.com for signature" | `send-for-signature` |
 | "Has Ola signed the lease yet?" / "What am I still waiting on?" | `signature-status` |
 | "Remind Ola" / "He never got it, his email is wrong" | `chase-signer` |
+| "Give them until Friday" / "Cancel it" / "Send it again" | `manage-request` |
 | "Get me the signed contract" / "Email the signed copy to our accountant" | `get-signed-copy` |
+| "Make a template from this contract" / "Change the notice period" | `manage-templates` |
 | "Send the employment contract template to our new hire" | `send-form` |
 | "What forms are waiting for my review?" / "Approve Ann's form" | `review-form` |
 
